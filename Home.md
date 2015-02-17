@@ -1,0 +1,24 @@
+Welcome to the anaplan-mulesoft wiki!
+
+# Introduction #
+This is the Anaplan Connector for Mulesoft Anypoint Studio. This connector assumes the following:
+
+* You already have access to [Anaplan](www.Anaplan.com) (via Login / Password or certificate)
+* You are familiar with how Anaplan Integrations work
+* You know how to use [Mulesoft Anypoint Studio](https://www.mulesoft.com/platform/mule-studio) 
+
+
+# Versions #
+## Anaplan Connector 1.0.0 ##
+
+* Support for Imports
+* Support for Exports
+* Support for Deletes
+* Basic Authentication with User Name and Password
+* Certificate Authentication
+
+## Anaplan Connector 1.1.0 ##
+
+* Support for Processe
+* Update to Documentation
+* Renaming "Other Actions" to "Delete" 
