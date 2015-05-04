@@ -19,6 +19,6 @@ This is the Anaplan Connector for Mulesoft Anypoint Studio. This connector assum
 
 ## Anaplan Connector 1.1.0 ##
 
-* Support for Processe
-* Update to Documentation
-* Renaming "Other Actions" to "Delete" 
+* Support for Processes
+* Update to Documentation (added release notes and updated README)
+* Renaming "Other Actions" to "Delete"
