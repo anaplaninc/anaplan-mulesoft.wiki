@@ -9,6 +9,20 @@ This is the Anaplan Connector for Mulesoft Anypoint Studio. This connector assum
 
 
 # Versions #
+## Anaplan Connector 1.1.1 ##
+
+* Added demo workflows under the Demo folder
+* Added .adoc format for documentation
+* Tuned pom.xml 
+* Version Community Certified by Mulesoft
+* Also available via Anypoint Studio
+
+## Anaplan Connector 1.1.0 ##
+
+* Support for Processes
+* Update to Documentation (added release notes and updated README)
+* Renaming "Other Actions" to "Delete"
+
 ## Anaplan Connector 1.0.0 ##
 
 * Support for Imports
@@ -16,9 +30,3 @@ This is the Anaplan Connector for Mulesoft Anypoint Studio. This connector assum
 * Support for Deletes
 * Basic Authentication with User Name and Password
 * Certificate Authentication
-
-## Anaplan Connector 1.1.0 ##
-
-* Support for Processes
-* Update to Documentation (added release notes and updated README)
-* Renaming "Other Actions" to "Delete"
