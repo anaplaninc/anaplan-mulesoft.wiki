@@ -9,6 +9,10 @@ This is the Anaplan Connector for Mulesoft Anypoint Studio. This connector assum
 
 
 # Versions #
+## Anaplan Connector 1.1.2 ##
+
+* Patch to fix [No Transport Provider](https://github.com/anaplaninc/anaplan-mulesoft/issues/44) bug.
+
 ## Anaplan Connector 1.1.1 ##
 
 * Added demo workflows under the Demo folder
